@@ -1,0 +1,12 @@
+
+streamlit
+pandas
+numpy
+plotly
+requests
+python-dotenv
+pydantic
+openai
+reportlab
+folium
+streamlit-folium
